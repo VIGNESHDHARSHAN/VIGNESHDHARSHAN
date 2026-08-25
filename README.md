@@ -47,4 +47,4 @@ My journey of learning AI/ML through practical projects.
 
 ## Connect With Me
 
-LinkedIn | GitHub | Email
+[LinkedIn ](https://www.linkedin.com/in/vignesh-dharshan-248990320)| [https://github.com/VIGNESHDHARSHAN](https://github.com/VIGNESHDHARSHAN) | 24104056@nec.edu.in
