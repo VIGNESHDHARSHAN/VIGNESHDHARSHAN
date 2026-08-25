@@ -1,16 +1,50 @@
-## Hi there 👋
+Hi 👋 I'm Vignesh Dharshan
 
-<!--
-**VIGNESHDHARSHAN/VIGNESHDHARSHAN** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science Engineering Student
+💻 C++ | Java | JavaScript | React | Spring Boot
+🤖 Exploring AI/ML and building real-world AI products
+🚀 Interested in Full-Stack Development & Artificial Intelligence
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🔭 Currently building full-stack applications
+- 🌱 Learning AI/ML and modern development tools
+- 💡 Strong interest in problem solving with C++
+- 🧠 Exploring Hugging Face, Kaggle, LangChain and LangGraph
+- 🏆 Winner of an Idea Pitching Competition
+
+## Tech Stack
+
+### Languages
+C | C++ | Java | Python | JavaScript
+
+### Frontend
+HTML | CSS | JavaScript | React
+
+### Backend
+Node.js | Express | Spring Boot
+
+### AI / ML
+Python | NumPy | Pandas | Google Colab | Hugging Face | LangChain | LangGraph
+
+### Databases
+Oracle | MongoDB | MySQL
+
+## Featured Projects
+
+🚀 Smart Supermarket
+A product availability management system for supermarkets.
+
+🍱 Food Waste Management
+A platform for managing surplus food and reducing food waste.
+
+🤖 AI 90 Days Bootcamp
+My journey of learning AI/ML through practical projects.
+
+## Achievements
+
+🏆 Winner – Idea Pitching Competition
+
+## Connect With Me
+
+LinkedIn | GitHub | Email
